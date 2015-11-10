@@ -2,4 +2,5 @@
 1. [CSS Basico](https://github.com/toniherse86/HTMLyCSS/wiki/CSS-B%C3%A1sico/_edit)  
 1. [Añadir CSS a nuestros ficheros](https://github.com/toniherse86/HTMLyCSS/wiki/A%C3%B1adir-CSS-a-nuestros-ficheros/_edit)  
 1. [Selector de clase](https://github.com/toniherse86/HTMLyCSS/wiki/Selector-de-clase)  
-1. [Selector de indentidad](https://github.com/toniherse86/HTMLyCSS/wiki/Selector-de-indentidad/_edit)
+1. [Selector de indentidad](https://github.com/toniherse86/HTMLyCSS/wiki/Selector-de-indentidad/_edit)  
+1. [Selectores descendentes](https://github.com/toniherse86/HTMLyCSS/wiki/Selectores-descendentes/_edit)
