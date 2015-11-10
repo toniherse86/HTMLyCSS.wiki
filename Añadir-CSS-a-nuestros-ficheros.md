@@ -29,6 +29,7 @@ Se usa en raras ocasiones, cuando nuestra web consta de una sola página.
 <title>Page Title</title>
 <style>body {color: red;}</style>
 </head>
+<body>
 Hola Mundo
 </body>
 </html>
