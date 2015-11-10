@@ -6,4 +6,3 @@ Formación de reglas CSS
 
 ´´´css
 p { color : blue; }
-´´´css
