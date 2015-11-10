@@ -1,5 +1,5 @@
 Añadir CSS a nuestros ficheros
-```html
+```css
 # 1ª forma
 
 NO debe usarse
