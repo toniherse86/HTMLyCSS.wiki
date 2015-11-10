@@ -15,7 +15,7 @@ NO debe usarse
 Hola Mundo
 </body>
 </html>
-
+```html
 
 **2ª forma**
 Se usa en raras ocasiones, cuando nuestra web consta de una sola página.
