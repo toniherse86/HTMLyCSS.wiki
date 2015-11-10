@@ -1,4 +1,5 @@
 Estructura básica HTML
+```html
 
 <!doctype html>
 <html>
@@ -10,3 +11,5 @@ Estructura básica HTML
 
 </body>
 </html>
+
+´´´html
