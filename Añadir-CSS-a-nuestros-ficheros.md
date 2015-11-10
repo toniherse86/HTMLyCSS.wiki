@@ -1,6 +1,6 @@
 Añadir CSS a nuestros ficheros
 ```html
-1ª forma
+# 1ª forma
 
 NO debe usarse
 
@@ -16,7 +16,7 @@ Hola Mundo
 </html>
 
 
-2ª forma
+# 2ª forma
 Se usa en raras ocasiones, cuando nuestra web consta de una sola página.
 
 
@@ -31,7 +31,7 @@ Hola Mundo
 </body>
 </html>
 
-3ª forma
+# 3ª forma
 Uso correcto para incrustar CSS
 
 <!doctype html>
