@@ -1,6 +1,6 @@
 # Añadir CSS a nuestros ficheros
 
- ##1ª forma## 
+ #1ª forma
 
 NO debe usarse
 
