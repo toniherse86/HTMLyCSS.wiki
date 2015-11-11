@@ -2,9 +2,9 @@ MARCAS DE ASPECTO
 
 1. b - sirve para resaltar palabras en negrita **hola**
 1. cite - sirve para títulos de libros, películas, etc <cite> hola </cite>
-1. code - sirve para marcar el código de un programa. <code> hola </code>
-1. del - sirve para 
-dfn
+1. code - sirve para marcar el código de un programa. 
+1. del - El elemento del (deleted-borrado) marca las partes de un texto o documento que han sido suprimidas o    sustituidas <del>hola</del>
+1. dfn
 em
 i
 ins
