@@ -12,8 +12,8 @@ MARCAS DE ASPECTO
 1. mark - Representa un texto resaltado. ej: <mark>hola</mark>
 1. q - Crea citas en linea, marca las citas a otros autores o documentos. ej: <q>hola</q>
 1. samp - Señala lo que es una salida de un programa. <samp>hola</samp>
-small
-sub
-sup
-time
-var
+1. small - Aplica al texto marcado un tamaño de fuente más pequeño. ej: <small>hola</small>
+1. sub - Crea un subíndice posicionando el texto marcado por debajo de la linea. ej: <sub>hola</sub>
+1. sup - Crea un superíndice posicionando el texto marcado por encima de la linea. ej: <sup>hola</sup>
+1. time - Establece una referencia de tiempo o fecha. ej: <time>hola</time>
+1. var - Marca variables de programas y similares.
