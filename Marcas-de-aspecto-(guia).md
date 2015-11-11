@@ -11,7 +11,7 @@ MARCAS DE ASPECTO
 1. kbd - Marca el texto que debe introducir el usuario. ej: <kbd>hola</kbd>
 1. mark - Representa un texto resaltado. ej: <mark>hola</mark>
 1. q - Crea citas en linea, marca las citas a otros autores o documentos. ej: <q>hola</q>
-samp
+1. samp - Señala lo que es una salida de un programa. <samp>hola</samp>
 small
 sub
 sup
