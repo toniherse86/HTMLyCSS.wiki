@@ -7,7 +7,7 @@ MARCAS DE ASPECTO
 1. **dfn** - Sirve para marcar el término que se quiere definir. 
 1. **em** - Sirve para marcar con énfasis las partes importantes de un texto. Ej: <em>hola</em>
 1. **i** - Muestra el texto marcado con un estilo en cursiva. Ej: <i>hola</i>
-1. **ins** - Sirve para marcar las partes de un texto que han sido añadidos al documento. Ej: <ins>hola</ins>
+1. **ins** - Marca las partes de un texto que han sido añadidos al documento. Ej: <ins>hola</ins>
 1. **kbd** - Marca el texto que debe introducir el usuario. Ej: <kbd>hola</kbd>
 1. **mark** - Representa un texto resaltado. Ej: <mark>hola</mark>
 1. **q** - Crea citas en linea, marca las citas a otros autores o documentos. Ej: <q>hola</q>
