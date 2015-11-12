@@ -4,5 +4,7 @@
 
 **TIPOS DE FUENTES**
 
-**Serif**Georgia, Palatino, Book Antiqua, Times New Roman, Garamond, etc.<br>**Sains Serif**
+**Serif**
+<br>Georgia, Palatino, Book Antiqua, Times New Roman, Garamond, etc.<br>
+**Sains Serif**<br>
   Arial, Helvetica, Lucida Sans Unicode, Tahoma, Comic Sans, etc.
