@@ -1,4 +1,4 @@
-
+```html
 **Nombre del color**                      **Color Hexadecimal****Color RGB**	
 	
 Red	                                     #FF0000	         255,0,0	
