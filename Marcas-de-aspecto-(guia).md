@@ -15,5 +15,5 @@ MARCAS DE ASPECTO
 1. **small** - Aplica al texto marcado un tamaño de fuente más pequeño. Ej: <small>hola</small>
 1. **sub** - Crea un subíndice posicionando el texto marcado por debajo de la linea. Ej: <sub>hola</sub>
 1. **sup** - Crea un superíndice posicionando el texto marcado por encima de la linea. Ej: <sup>hola</sup>
-1. **time** - Establece una referencia de tiempo o fecha. Ej: <time>hola</time>
+1. **time** - Establece una referencia de tiempo o fecha. Ej: <time>12:00</time>
 1. **var** - Marca variables de programas y similares.
