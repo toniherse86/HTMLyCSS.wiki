@@ -1,12 +1,5 @@
 Tabla con enlaces e imagenes.
 
-<!doctype html>
-<html lang="es">
-<head>
-	<meta charset="UTF-8">
-	<title>Document</title>
-</head>
-<body>
 	<table>
 		<tr>
 			<td><a href="https://www.google.es"/><img src="http://nuevomundoradio.com/wp-content/uploads/2015/09/googlee.jpg" 
@@ -29,5 +22,3 @@ Tabla con enlaces e imagenes.
 	</table>
 	
 	
-</body>
-</html>
