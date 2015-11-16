@@ -1,5 +1,3 @@
-Tabla con enlaces e imagenes.
-
 	<table>
 		<tr>
 			<td><a href="https://www.google.es"/><img src="http://nuevomundoradio.com/wp-content/uploads/2015/09/googlee.jpg" 
@@ -20,5 +18,4 @@ Tabla con enlaces e imagenes.
 		
 		
 	</table>
-	
 	
