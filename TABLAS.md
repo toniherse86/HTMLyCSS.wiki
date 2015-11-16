@@ -1,5 +1,5 @@
 Tabla con enlaces e imagenes.
-
+```html
 <!doctype html>
 <html lang="es">
 <head>
