@@ -1,6 +1,7 @@
 Tabla con enlaces e imagenes.
 
-
+<body>
+<tr>
 			<td><a href="https://www.google.es"/><img src="http://nuevomundoradio.com/wp-content/uploads/2015/09/googlee.jpg" 
 		width="150px" alt="google"><a/></td>
 			<td><a href="https://es.yahoo.com"/> <img src="http://cdn3.computerhoy.com/sites/computerhoy.com/files/novedades/yahoo-logo.jpg" 
