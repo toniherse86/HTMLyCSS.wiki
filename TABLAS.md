@@ -1,11 +1,5 @@
 Tabla con enlaces e imagenes.
-```html
-<!doctype html>
-<html lang="es">
-<head>
-	<meta charset="UTF-8">
-	<title>Document</title>
-</head>
+
 <body>
 	<table>
 		<tr>
