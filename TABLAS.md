@@ -10,9 +10,9 @@
 		width="150px" alt="google"><a/></td>
 		</tr>
 		<tr>
-			<td><a href="https://www.google.es"/>Google</a></td>
-			<td><a href="https://es.yahoo.com"/> Yahoo</a></td>
-			<td><a href="https://www.google.es"/>Google</a></td>
+			<td><a href="https://www.google.es"/>Google</td>
+			<td><a href="https://es.yahoo.com"/> Yahoo</td>
+			<td><a href="https://www.google.es"/>Google</td>
 			
 		</tr>
 		
