@@ -1,3 +1,10 @@
+	<!doctype html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<title>Document</title>
+</head>
+<body>
 	<table>
 		<tr>
 			<td><a href="https://www.google.es"/><img src="http://nuevomundoradio.com/wp-content/uploads/2015/09/googlee.jpg" 
@@ -13,3 +20,7 @@
 			<td><a href="https://www.google.es"/>Google</a></td>
 		</tr>
 		</table>
+	
+	
+</body>
+</html>
