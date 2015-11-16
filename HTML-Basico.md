@@ -1,5 +1,5 @@
 #Inicio
-* [títulos](https://github.com/toniherse86/HTMLyCSS/wiki/HTML-Basico#inicio)
+* [títulos](https://github.com/toniherse86/HTMLyCSS/wiki/HTML-Basico#t%C3%ADtulos)
 * [párrafos](https://github.com/toniherse86/HTMLyCSS/wiki/HTML-Basico#p%C3%A1rrafos)  
 
 #Títulos
