@@ -1,6 +1,6 @@
-Margin, es la separacion que se le da a los elementos.
-Border, es para asignar un borde al elemento.
-Padding, para darle un fondo entre el elemento y el borde.
+Margin, es la separacion que se le da a los elementos.  
+Border, es para asignar un borde al elemento.  
+Padding, para darle un fondo entre el elemento y el borde.  
 
 ```html
 <!doctype html>
