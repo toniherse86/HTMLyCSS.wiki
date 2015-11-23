@@ -21,15 +21,15 @@
 		padding:10px; width:10px;
 		border-radius:4px;}
 		
-		.numeros{background-color:white;}
+		.numeros{background-color:white;box-shadow:1px 1px;}
 		
-		.signos{background-color:#FEDABA;}
+		.signos{background-color:#FEDABA;box-shadow:1px 1px;}
 		
-		.igual{background-color:#F1FE94;}
+		.igual{background-color:#F1FE94;box-shadow:1px 1px;}
 		
-		.c{background-color:#FF7B86;}
+		.c{background-color:#FF7B86;box-shadow:1px 1px;}
 		
-		.pantalla{background-color:#7FA8BC;}
+		.pantalla{background-color:#7FA8BC;box-shadow:1px 1px;}
 		
 	</style>
 	
@@ -59,7 +59,7 @@
 		<td class="numeros">1</td>
 		<td class="numeros">2</td>
 		<td class="numeros">3</td>
-		<td class="signos">%</td>
+		<td class="signos">/</td>
 	</tr>	
 	<tr>
 		<td class="numeros">0</td>
