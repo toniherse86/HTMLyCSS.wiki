@@ -14,14 +14,7 @@
 		border-color:red;
 		box-shadow:0px 0px 5px red;
 	}
-	
-	
-	
 </style>
-	
-	
-	
-	
 	
 </head>
 <body>
@@ -59,8 +52,6 @@
 		
 		
 	</table>
-	
-	
 	
 </body>
 </html>
